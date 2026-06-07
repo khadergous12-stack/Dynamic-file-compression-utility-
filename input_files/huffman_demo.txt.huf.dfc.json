@@ -1,0 +1,13 @@
+{
+  "source": "input_files/huffman_demo.txt",
+  "output": "input_files\\huffman_demo.txt.huf",
+  "codec": "huffman",
+  "level": 0,
+  "chunk": 0,
+  "sha256": "06e2f3147ebed81a37abcb0cdba5a589586687751ff64677c16cd5ad8b09d4f5",
+  "orig_bytes": 267,
+  "out_bytes": 369,
+  "compression_ratio": 1.382,
+  "space_saved_pct": -38.2,
+  "elapsed_sec": 0.003
+}

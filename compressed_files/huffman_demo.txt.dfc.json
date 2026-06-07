@@ -1,0 +1,13 @@
+{
+  "source": "input_files\\huffman_demo.txt",
+  "output": "compressed_files\\huffman_demo.txt",
+  "codec": "zstd",
+  "level": 6,
+  "chunk": 2097152,
+  "sha256": "06e2f3147ebed81a37abcb0cdba5a589586687751ff64677c16cd5ad8b09d4f5",
+  "orig_bytes": 267,
+  "out_bytes": 176,
+  "compression_ratio": 0.6592,
+  "space_saved_pct": 34.08,
+  "elapsed_sec": 0.004
+}

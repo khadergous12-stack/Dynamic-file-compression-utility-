@@ -1,0 +1,13 @@
+{
+  "source": "input_files\\data.json",
+  "output": "compressed_files\\data.json",
+  "codec": "zstd",
+  "level": 8,
+  "chunk": 4194304,
+  "sha256": "873006a91fd0da241ee666cf3860515ad123d1812d20cffb6398747117cbc451",
+  "orig_bytes": 14359,
+  "out_bytes": 606,
+  "compression_ratio": 0.0422,
+  "space_saved_pct": 95.78,
+  "elapsed_sec": 0.004
+}

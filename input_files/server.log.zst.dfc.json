@@ -1,0 +1,13 @@
+{
+  "source": "input_files/server.log",
+  "output": "input_files\\server.log.zst",
+  "codec": "zstd",
+  "level": 8,
+  "chunk": 4194304,
+  "sha256": "6c052e0fa404d02f6608a386f88c9cb96d9922f2bb79085cdf9c183cdb8fae2e",
+  "orig_bytes": 36792,
+  "out_bytes": 1856,
+  "compression_ratio": 0.0504,
+  "space_saved_pct": 94.96,
+  "elapsed_sec": 0.0119
+}

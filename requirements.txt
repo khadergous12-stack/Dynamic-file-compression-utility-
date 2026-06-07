@@ -1,0 +1,5 @@
+zstandard>=0.21.0
+brotli>=1.1.0
+xxhash>=3.4.1
+pytest>=7.4.0
+pillow>=10.0.0

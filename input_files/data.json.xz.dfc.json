@@ -1,0 +1,13 @@
+{
+  "source": "input_files/data.json",
+  "output": "input_files\\data.json.xz",
+  "codec": "lzma",
+  "level": 7,
+  "chunk": 1048576,
+  "sha256": "873006a91fd0da241ee666cf3860515ad123d1812d20cffb6398747117cbc451",
+  "orig_bytes": 14359,
+  "out_bytes": 736,
+  "compression_ratio": 0.0513,
+  "space_saved_pct": 94.87,
+  "elapsed_sec": 0.01
+}
