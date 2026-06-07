@@ -301,18 +301,7 @@ huffman    huff    36,492   23,306    0.639   36.1%   0.014s
   Result   : ✅ PASS — Round-trip SHA-256 matched!
 ```
 
----
-
-## 🖼️ Screenshots
-
-| Screenshot | What It Shows |
-|---|---|
-| `images/screenshot_01_huffman.png` | Huffman codes table — char, freq, binary code, bits |
-| `images/screenshot_02_compression.png` | Compression report — codec, ratio, SHA-256 |
-| `images/screenshot_03_test.png` | pytest results — 20 passed |
-| `images/screenshot_04_benchmark.png` | Benchmark — all codecs compared |
-
----
+---    
 
 ## 🎓 Learning Outcomes
 
@@ -372,46 +361,6 @@ git branch -M main
 git remote add origin https://github.com/khadergous12-stack/Dynamic-File-Compression-Utility.git
 git push -u origin main
 ```
-
-### GitHub Topics (Tags)
-`python` `dsa` `huffman-coding` `file-compression` `greedy-algorithm` `binary-tree` `min-heap` `zstd` `lzma` `cli-tool` `placement-prep` `brotli`
-
----
-
-## 💼 Interview Preparation
-
-**Q1. Explain your project.**
-> I built a smart file compressor that automatically selects the best lossless codec based on content type. The DSA core is Huffman Coding — I built the frequency table (HashMap), constructed the tree using a Min-Heap (priority queue), and generated prefix-free codes via DFS traversal. The utility also supports zstd, brotli, gzip, bz2, and lzma with streaming compression. Every file gets a SHA-256 manifest for verified lossless round-trip decompression.
-
-**Q2. What problem does this project solve?**
-> Storage and transfer costs grow with data volume. One codec at a fixed level wastes either ratio or speed. This utility auto-detects file content and picks the right codec + level — achieving up to 96% compression on repetitive files like server logs.
-
-**Q3. Which algorithm did you use?**
-> Huffman Coding — a greedy, lossless data compression algorithm that assigns shorter codes to frequent characters and longer codes to rare ones.
-
-**Q4. Why is Huffman Coding called a greedy algorithm?**
-> At each step, it picks the two nodes with the lowest frequency from the min-heap and merges them. This locally optimal choice leads to a globally optimal prefix-free code tree.
-
-**Q5. What data structures did you use?**
-> HashMap (frequency table), Min-Heap / Priority Queue (heapq), Binary Tree (HuffmanNode), Dictionary (code lookup), and Bytearray (bit packing).
-
-**Q6. What is a Huffman Tree?**
-> A binary tree where every leaf holds a character. The path from root to leaf — left=0, right=1 — is that character's binary code. No code is a prefix of another, so decoding is always unambiguous.
-
-**Q7. What is lossless compression?**
-> The original file can be recovered bit-for-bit after decompression. We verify this with SHA-256: if the hash of the decompressed file matches the manifest hash, the round-trip is confirmed lossless.
-
-**Q8. How do you calculate the compression ratio?**
-> `ratio = compressed_size / original_size`. A ratio of 0.05 means 95% space saved. For server.log (36 KB), zstd achieves 0.0508 = 94.9% saved.
-
-**Q9. What challenges did you face?**
-> Building a prefix-free Huffman Tree, handling bit padding (encoded bits don't always divide evenly into bytes), decompressing exactly to original length, and making large-file compression memory-safe via streaming chunks.
-
-**Q10. How can this project be improved?**
-> Parallel frame compression (multiple CPU cores), zstd dictionary training for repetitive corpora, AES-GCM encryption after compression, a GUI dashboard with compression ratio charts, and cloud streaming support for S3/GCS.
-
----
-
 ## 👨‍💻 Author
 
 **Khadergouse Savanur**
@@ -422,6 +371,3 @@ Computer Science Student | GM University
 GitHub: [@khadergous12-stack](https://github.com/khadergous12-stack)
 
 ---
-
-## ⭐ GitHub Topics
-`python` `dsa` `huffman-coding` `file-compression` `greedy-algorithm` `binary-tree` `min-heap` `zstd` `lzma` `cli-tool` `placement-prep`
